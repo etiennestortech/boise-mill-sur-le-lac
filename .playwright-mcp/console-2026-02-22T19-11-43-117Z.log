@@ -1,0 +1,10 @@
+[   62837ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[  195414ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[  427752ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[  434035ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[  523907ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[  575526ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[  712245ms] SyntaxError: Failed to execute 'querySelector' on 'Document': '#' is not a valid selector.
+    at HTMLAnchorElement.<anonymous> (http://localhost:8850/index.html:1288:28)
+[ 1160150ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
+[ 4755009ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8850/favicon.ico:0
